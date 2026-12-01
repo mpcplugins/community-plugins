@@ -1,0 +1,17 @@
+{
+    "name": "Expansion Manager",
+    "manufacturer": "The Disk King",
+    "version": "1.1.0",
+    "format": "vst2",
+    "kind": "instrument",
+    "uid": "TDKX",
+    "numInputs": 0,
+    "numOutputs": 2,
+    "category": "Utility",
+    "file32": "VST/expansion-manager-arm32.so",
+    "file64": "VST/expansion-manager-arm64.so",
+    "description": "Expansion Manager by The Disk King: install MPC expansion packs (.xpn) right on the MPC. Pick the drive, see free space, keep track of what is installed where. Drop packs from your phone.",
+    "author": "The Disk King",
+    "url": "https://thediskking.com/",
+    "license": "All rights reserved"
+}
