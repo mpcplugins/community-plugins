@@ -19,7 +19,7 @@ A zip you download by hand **never updates itself**. Install **[MPC Plugins Mana
 
 | Plugin | | Download |
 |---|---|---|
-| **[Expansion Manager](expansion-manager/)** | Install .xpn expansion packs right on your MPC, and get free expansions | [![Download](assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/expansion-manager-v1.1.0/Expansion-Manager-1.1.0-mpc-sdk.zip) |
+| **[Expansion Manager](expansion-manager/)** | Install .xpn expansion packs right on your MPC, and get free expansions | [![Download](assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/expansion-manager-v1.1.1/Expansion-Manager-1.1.1-mpc-sdk.zip) |
 | **[MPC Plugin Scanner](mpc-plugin-scanner/)** | Safety check for every plugin on your MPC | [![Download](assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/mpc-plugin-scanner-v1.2.0/MPC-Plugin-Scanner-1.2.0-mpc-sdk.zip) |
 | **[Hybrid Phatt](hybrid-phatt/)** | 90s-style ROM sound module | [![Download](assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/hybrid-phatt-v0.2.0/Hybrid-Phatt-0.2.0-mpc-sdk.zip) |
 | **[Trifecta Workstation](trifecta-workstation/)** | 2000s-style workstation: blue screen, programs, combis, arpeggiator | [![Download](assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/trifecta-workstation-v0.1.1/Trifecta-Workstation-0.1.1-mpc-sdk.zip) |

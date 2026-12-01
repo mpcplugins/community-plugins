@@ -6,7 +6,7 @@ An MPC on its own cannot install an `.xpn` file. Only MPC desktop can, by unzipp
 `Expansions` folder on a drive. Expansion Manager does the same thing on the MPC itself, and gets free
 expansions from The Disk King straight onto your MPC.
 
-**Version 1.1.0. Tested on Gen 2 (Akai MPC Live III), MPC OS 3.10.1. Gen 1 not tested yet. Use at your own risk.**
+**Version 1.1.1. Tested on Gen 2 (Akai MPC Live III), MPC OS 3.10.1. Gen 1 not tested yet. Use at your own risk.**
 
 ## Download
 
@@ -14,11 +14,11 @@ expansions from The Disk King straight onto your MPC.
 
 **Gen 1** (32-bit): MPC Live, Live II, One, One+, X, Key 61, Key 37, Force
 
-[![Download Expansion Manager 1.1.0 for Gen 1](../assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/expansion-manager-v1.1.0/Expansion-Manager-1.1.0-mpc-armv7.zip)
+[![Download Expansion Manager 1.1.1 for Gen 1](../assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/expansion-manager-v1.1.1/Expansion-Manager-1.1.1-mpc-armv7.zip)
 
 **Gen 2** (64-bit): MPC Live III, XL
 
-[![Download Expansion Manager 1.1.0 for Gen 2](../assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/expansion-manager-v1.1.0/Expansion-Manager-1.1.0-mpc-aarch64.zip)
+[![Download Expansion Manager 1.1.1 for Gen 2](../assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/expansion-manager-v1.1.1/Expansion-Manager-1.1.1-mpc-aarch64.zip)
 
 [![Get updates with MPC Plugins Manager](../assets/updates-button.png)](https://mpcplugins.github.io/p/mpc-plugins-manager/)
 
@@ -45,7 +45,7 @@ expansions from The Disk King straight onto your MPC.
 - **UNINSTALL** (tap twice) to make the MPC start faster. **RESTORE** brings it back.
 - **GET / DOWNLOAD EXPANSIONS** (the green tab): free expansions from The Disk King, with their cover photos.
   Tap DOWNLOAD, pick a drive, then INSTALL. Stopped downloads carry on where they left off.
-- **Cover photos** on every card, read out of each pack.
+- **Cover photos** on every card, read out of each pack. New covers show after the MPC restarts.
 - **Send packs from your phone or computer** on the same Wi-Fi (4-digit PIN).
 - Same look and 10 themes as MPC Plugins Manager.
 
