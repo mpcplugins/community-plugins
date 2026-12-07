@@ -13,6 +13,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.parse
 import urllib.request
 import zipfile
@@ -22,13 +23,21 @@ REPO = "mpcplugins/community-plugins"
 KEY = os.environ.get("COMMUNITY_FEED_KEY", "").strip()
 
 
-def api(action, params=None, data=None, raw=False):
+def api(action, params=None, data=None, raw=False, tries=4):
+    """Calls the site, retrying a few times: a short hosting hiccup must not fail the hourly run."""
     q = urllib.parse.urlencode(dict(params or {}, key=KEY))
-    req = urllib.request.Request(SITE + action + "?" + q, data=urllib.parse.urlencode(data).encode() if data else None,
-                                 headers={"User-Agent": "community-plugins-publisher"})
-    with urllib.request.urlopen(req, timeout=300) as r:
-        body = r.read()
-    return body if raw else json.loads(body)
+    for i in range(tries):
+        req = urllib.request.Request(SITE + action + "?" + q, data=urllib.parse.urlencode(data).encode() if data else None,
+                                     headers={"User-Agent": "community-plugins-publisher"})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                body = r.read()
+            return body if raw else json.loads(body)
+        except (OSError, ValueError) as e:  # URLError/HTTPError/timeouts are OSError; bad JSON is ValueError
+            if i == tries - 1:
+                raise
+            print("site call %s failed (%s), retrying in %d s" % (action, e, 20 * (i + 1)), flush=True)
+            time.sleep(20 * (i + 1))
 
 
 def slug(name):
@@ -59,7 +68,12 @@ def run(*args):
 def main():
     if not KEY:
         sys.exit("COMMUNITY_FEED_KEY is not set")
-    uploads = api("approved.json")["uploads"]
+    try:
+        uploads = api("approved.json")["uploads"]
+    except (OSError, ValueError) as e:
+        # Site down for a while: nothing is lost (uploads stay queued), the next hourly run picks them up.
+        print("::warning::thediskking.com did not answer (%s); will try again next hour" % e)
+        return
     print("approved uploads waiting:", len(uploads))
     os.makedirs("work", exist_ok=True)
     os.makedirs("docs/screenshots", exist_ok=True)
