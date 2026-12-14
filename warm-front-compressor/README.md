@@ -5,7 +5,7 @@ meters, a 12-light GAIN REDUCTION strip, three compressor styles (CLASSIC, VINTA
 filter, and **27 presets**, including 19 built from the published settings of the most famous studio
 compressors of all time.
 
-**Version 1.0.1. Tested on Gen 1 (Akai MPC X SE) and Gen 2 (Akai MPC Live III), MPC OS 3.10.1. Use at your own risk.**
+**Version 1.1.0. Tested on Gen 2 (Akai MPC Live III), MPC OS 3.10.1. Use at your own risk.**
 
 ![Warm Front Compressor on an MPC](warm-front-compressor.png)
 
@@ -27,11 +27,11 @@ Warm Front is an **insert effect**, not an instrument. To use it:
 
 **Gen 1** (32-bit): MPC Live, Live II, One, One+, X, Key 61, Key 37, Force
 
-[![Download Warm Front Compressor 1.0.1 for Gen 1](../assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/warm-front-compressor-v1.0.1/Warm-Front-Compressor-1.0.1-mpc-armv7.zip)
+[![Download Warm Front Compressor 1.1.0 for Gen 1](../assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/warm-front-compressor-v1.1.0/Warm-Front-Compressor-1.1.0-mpc-armv7.zip)
 
 **Gen 2** (64-bit): MPC Live III, XL
 
-[![Download Warm Front Compressor 1.0.1 for Gen 2](../assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/warm-front-compressor-v1.0.1/Warm-Front-Compressor-1.0.1-mpc-aarch64.zip)
+[![Download Warm Front Compressor 1.1.0 for Gen 2](../assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/warm-front-compressor-v1.1.0/Warm-Front-Compressor-1.1.0-mpc-aarch64.zip)
 
 [![Get updates with MPC Plugins Manager](../assets/updates-button.png)](https://mpcplugins.github.io/p/mpc-plugins-manager/)
 
@@ -40,7 +40,7 @@ Warm Front is an **insert effect**, not an instrument. To use it:
 **Easiest:** on your MPC, open **MPC Plugins Manager**, find **Warm Front Compressor** and tap **Install**.
 
 **By hand, step by step:**
-1. Click the **DOWNLOAD** button above. A file called `Warm-Front-Compressor-1.0.1-mpc-sdk.zip` lands in your **Downloads** folder.
+1. Click the **DOWNLOAD** button above. A file called `Warm-Front-Compressor-1.1.0-mpc-sdk.zip` lands in your **Downloads** folder.
 2. Unzip it. On Windows: right-click the file, then **Extract All**. On a Mac: double-click it.
 3. Connect your MPC to the computer with its USB cable and switch it to **Computer Mode**, so its **internal drive** shows up on the computer.
 4. On the MPC's internal drive, open the folder **VST2 Plugins** (make it if it is not there).
@@ -66,7 +66,7 @@ Warm Front is an **insert effect**, not an instrument. To use it:
 | KNEE | soft to hard | Soft = gentle, gradual start; hard = squeezes right at the threshold. |
 | METER VU / GR | | VU: the needles show input and output level. GR: the OUTPUT needle shows gain reduction. |
 | LINK ON / OFF | | ON: left and right compress together (keeps the stereo picture steady). OFF: each side on its own. |
-| SIDECHAIN FILTER + FREQ | 20 Hz to 20 kHz | Stops low bass from making the compressor pump. 60 to 120 Hz is typical. |
+| SIDECHAIN FILTER + FREQ | 20 Hz to 20 kHz | Stops low bass from making the compressor pump. 60 to 120 Hz is typical. The amber readout under the switch shows the frequency as you turn FREQ. |
 | SIDECHAIN SOURCE INT / EXT | | INT only in 1.0 (EXT is planned). |
 | COMPRESSOR STYLE | CLASSIC / VINTAGE / MODERN | CLASSIC: 1980s console bus VCA, punchy glue. VINTAGE: smooth, program-dependent, opto/tube-style warmth. MODERN: clean and fast, with look-ahead. |
 | GAIN REDUCTION lights | 0 to 15 dB | How much it is squeezing right now. |
@@ -184,7 +184,14 @@ settings a preset is based on. Warm Front Compressor is an original plugin; it i
 affiliated with or endorsed by, any of these companies. Artist and engineer names are given only as history of the
 hardware, not as endorsements of this plugin.
 
-## What is new in 1.0.1
+## What is new in 1.1.0
+
+- **FREQ readout (you asked for it):** an amber calculator-style display under the SIDECHAIN FILTER switch shows the filter frequency as you turn FREQ: 20 Hz up to 20.0 kHz.
+- The OFF / ON switch moved up a little to make room.
+- Double-tap FREQ and its pop-up now shows Hz or kHz too.
+- Everything else as in 1.0.1. Your projects still open.
+
+## What was new in 1.0.1
 
 - **Presets move the panel:** pick a preset and the knobs, switches and buttons on the panel go to its settings.
 - **Starts on Default:** a new "Default" preset (nothing set) is first, and the plugin loads on it until you pick a preset.
@@ -193,6 +200,7 @@ hardware, not as endorsements of this plugin.
 
 ## Older versions
 
+- [1.0.1](https://github.com/mpcplugins/community-plugins/releases/tag/warm-front-compressor-v1.0.1): presets move the panel, a blank Default, DISKKING on the meters.
 - [1.0.0](https://github.com/mpcplugins/community-plugins/releases/tag/warm-front-compressor-v1.0.0): first release.
 
 ## Known limits

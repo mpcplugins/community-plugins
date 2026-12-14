@@ -7,7 +7,7 @@ standalone hardware. It is the punchy one: put it on kick, snare, bass or the dr
 - the amber BELOW / red ABOVE threshold lights;
 - a lamp-lit meter that lights up when you press POWER.
 
-**Version 1.0.1. Tested on Gen 1 (Akai MPC X SE) and Gen 2 (Akai MPC Live III), MPC OS 3.10.1. Use at your own risk.**
+**Version 1.1.0. Tested on Gen 2 (Akai MPC Live III), MPC OS 3.10.1. Use at your own risk.**
 
 ![dkx 160 Compressor on an MPC](dkx-160-compressor.png)
 
@@ -29,11 +29,11 @@ dkx 160 Compressor is an **insert effect**, not an instrument. To use it:
 
 **Gen 1** (32-bit): MPC Live, Live II, One, One+, X, Key 61, Key 37, Force
 
-[![Download dkx 160 Compressor 1.0.1 for Gen 1](../assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/dkx-160-compressor-v1.0.1/dkx-160-Compressor-1.0.1-mpc-armv7.zip)
+[![Download dkx 160 Compressor 1.1.0 for Gen 1](../assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/dkx-160-compressor-v1.1.0/dkx-160-Compressor-1.1.0-mpc-armv7.zip)
 
 **Gen 2** (64-bit): MPC Live III, XL
 
-[![Download dkx 160 Compressor 1.0.1 for Gen 2](../assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/dkx-160-compressor-v1.0.1/dkx-160-Compressor-1.0.1-mpc-aarch64.zip)
+[![Download dkx 160 Compressor 1.1.0 for Gen 2](../assets/download-button.png)](https://github.com/mpcplugins/community-plugins/releases/download/dkx-160-compressor-v1.1.0/dkx-160-Compressor-1.1.0-mpc-aarch64.zip)
 
 [![Get updates with MPC Plugins Manager](../assets/updates-button.png)](https://mpcplugins.github.io/p/mpc-plugins-manager/)
 
@@ -42,7 +42,7 @@ dkx 160 Compressor is an **insert effect**, not an instrument. To use it:
 **Easiest:** on your MPC, open **MPC Plugins Manager**, find **dkx 160 Compressor** and tap **Install**.
 
 **By hand, step by step:**
-1. Click the **DOWNLOAD** button above. A file called `dkx-160-Compressor-1.0.1-mpc-sdk.zip` lands in your **Downloads** folder.
+1. Click the **DOWNLOAD** button above. A file called `dkx-160-Compressor-1.1.0-mpc-sdk.zip` lands in your **Downloads** folder.
 2. Unzip it. On Windows: right-click the file, then **Extract All**. On a Mac: double-click it.
 3. Connect your MPC to the computer with its USB cable and switch it to **Computer Mode**, so its **internal drive** shows up on the computer.
 4. On the MPC's internal drive, open the folder **VST2 Plugins** (make it if it is not there).
@@ -72,6 +72,7 @@ dkx 160 Compressor is an **insert effect**, not an instrument. To use it:
 | METER: INPUT / OUTPUT / GAIN | **INPUT** or **OUTPUT** = the level (0 = -18 dBFS, like 0 VU). **GAIN** = how many dB it is taking off (the needle moves left as it squeezes). The selected button glows. |
 | POWER | **Lights the meter** (and the threshold lights). Off = the meter goes dark and the sound passes untouched. |
 | HELP | Opens the help card. |
+| STEREO LINK | New in 1.1.0. **Lit** = left and right squeeze together (the stereo picture stays put). **Dark** = dual mono: each side on its own. |
 | Attack and release | Automatic, like the original: faster the bigger the jump (about 15 ms for 10 dB, 5 ms for 20 dB, 3 ms for 30 dB), and it lets go at about 120 dB per second. That is the 160's punch. |
 
 ## Presets
@@ -108,7 +109,15 @@ favourite for **kick, snare and bass**. dkx 160 follows the original instruction
 *dbx is a trademark of its owner. The Disk King is not affiliated with or endorsed by them; the name is used only to
 say which classic unit dkx 160 is inspired by. The dkx logo is The Disk King's own.*
 
-## What is new in 1.0.1
+## What is new in 1.1.0
+
+- **STEREO LINK switch (you asked for it):** a new button at the top right, next to the meter. **Lit** = left and right squeeze together, like before. **Dark** = dual mono: each side has its own detector and squeezes on its own.
+- It starts lit, so your projects and presets sound exactly the same.
+- The HELP card has a STEREO LINK line.
+- The original panel is untouched: features the 1976 unit never had go in their own strip at the top.
+- Everything else as in 1.0.1. Your projects still open.
+
+## What was new in 1.0.1
 
 - **Presets move the panel:** pick a preset and the knobs, switches and buttons on the panel go to its settings (OUTPUT, THRESHOLD and COMPRESSION knobs, POWER and the meter switch).
 - **Starts on Default:** a new "Default" preset (nothing set) is first, and the plugin loads on it until you pick a preset.
@@ -116,6 +125,7 @@ say which classic unit dkx 160 is inspired by. The dkx logo is The Disk King's o
 
 ## Older versions
 
+- [1.0.1](https://github.com/mpcplugins/community-plugins/releases/tag/dkx-160-compressor-v1.0.1): presets move the panel, a blank Default.
 - [1.0.0](https://github.com/mpcplugins/community-plugins/releases/tag/dkx-160-compressor-v1.0.0): first release.
 
 ## Known limits
