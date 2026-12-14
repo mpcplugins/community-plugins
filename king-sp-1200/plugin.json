@@ -1,7 +1,7 @@
 {
   "name": "KING SP-1200",
   "manufacturer": "The Disk King",
-  "version": "0.3.2",
+  "version": "1.0.0",
   "format": "vst2",
   "kind": "instrument",
   "uid": "TJ7t",
@@ -10,7 +10,7 @@
   "category": "Drum",
   "file32": "VST/king-sp-1200-arm32.so",
   "file64": "VST/king-sp-1200-arm64.so",
-  "description": "KING SP-1200 by The Disk King: Inspired by the E-mu SP-1200. 12-bit 26.04 kHz drum sampler, 10 seconds of memory, 32 sounds, 8 filtered channels, the original front panel and functions.",
+  "description": "KING SP-1200 by The Disk King: Inspired by the E-mu SP-1200. 12-bit 26.04 kHz drum sampler with the original sequencer (segments and songs), sampling, disks, 32 sounds and 8 filtered channels.",
   "author": "The Disk King",
   "url": "https://thediskking.com",
   "license": "MIT"

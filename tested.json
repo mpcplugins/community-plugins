@@ -355,5 +355,19 @@
     "device": "Akai MPC Live III",
     "firmware": "MPC OS 3.10.1",
     "date": "2026-12-01"
+  },
+  {
+    "id": "king-sp-1200",
+    "version": "1.0.0",
+    "device": "Akai MPC Live III",
+    "firmware": "MPC OS 3.10.1",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "king-sp-1200-sampler",
+    "version": "1.0.0",
+    "device": "Akai MPC Live III",
+    "firmware": "MPC OS 3.10.1",
+    "date": "2026-12-14"
   }
 ]

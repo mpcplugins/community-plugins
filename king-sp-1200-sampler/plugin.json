@@ -1,0 +1,17 @@
+{
+  "name": "KING SP-1200 Sampler",
+  "manufacturer": "The Disk King",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "TJ7s",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/king-sp-1200-sampler-arm32.so",
+  "file64": "VST/king-sp-1200-sampler-arm64.so",
+  "description": "KING SP-1200 Sampler by The Disk King: Inspired by the E-mu SP-1200. Put it on an audio track and sample into the KING SP-1200 from its SAMPLE module: VU with peak hold, +00/+20/+40 dB, threshold, length, arm and force, 26.04 kHz 12-bit.",
+  "author": "The Disk King",
+  "url": "https://thediskking.com",
+  "license": "MIT"
+}
